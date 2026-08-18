@@ -1,0 +1,6 @@
+
+sale_month  total_sales  total_units_sold  total_revenue
+----------  -----------  ----------------  -------------
+         1            2                15         1777.5
+         2            2                20           2417
+         3            3                19         2276.5

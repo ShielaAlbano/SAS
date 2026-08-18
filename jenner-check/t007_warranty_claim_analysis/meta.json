@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_warranty_claim_analysis",
+  "source_file": "Warrant_Claim_Analysis.sas",
+  "source_blob_sha": "606e60618ddba6a1460ab08572c6c6a8ba936921",
+  "source_commit": "32861fad25101123b081ae761a99a40b85324d16",
+  "notes": "Original reads an undefined warranty_claims table; substituted inline DATALINES with 6 claims across 3 tire types to exercise the PROC SQL count/sum/mean + dollar-format aggregation unmodified. Added a PROC PRINT."
+}

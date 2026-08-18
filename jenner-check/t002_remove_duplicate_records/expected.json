@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T14:55:00Z",
+  "_captured_run_id": "r_255667d9fedc41bdbfe6258f45d93b24",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 7 rows from DATALINES.",
+    "NOTE: 1 duplicate observations were deleted.",
+    "NOTE: Wrote tire_data_cleaned (6 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

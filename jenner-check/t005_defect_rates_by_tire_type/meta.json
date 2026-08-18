@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_defect_rates_by_tire_type",
+  "source_file": "Analyze_Defect_Rates_by_Tire_Type.sas",
+  "source_blob_sha": "6e0ae5e308338268700f615561ade28bbd67671f",
+  "source_commit": "32861fad25101123b081ae761a99a40b85324d16",
+  "notes": "Original reads an undefined tire_production table; substituted inline DATALINES with 12 units of defect_flag 0/1 across 3 tire types to exercise the PROC SQL group-by + 'calculated' column reference (defect_rate computed from calculated total_defects/total_produced) unmodified. Used simple list input ($ informat) for tire_type; an initial $12. formatted-input attempt on my own DATALINES setup consumed the whitespace-delimited defect_flag into the column range, a self-inflicted list/formatted-input mixing mistake, not a Jenner issue. Added a PROC PRINT."
+}

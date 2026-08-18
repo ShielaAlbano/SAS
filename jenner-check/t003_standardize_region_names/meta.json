@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_standardize_region_names",
+  "source_file": "Standardize_Region_Names.sas",
+  "source_blob_sha": "6813675d42bda266622a61a9d752962bf273b78b",
+  "source_commit": "32861fad25101123b081ae761a99a40b85324d16",
+  "notes": "Step 5 of the repo's cleaning pipeline. Original reads an undefined tire_data_validated table; substituted inline DATALINES with region-name variants matching the WHEN clauses (North Zone/Northern, South Zone/Southern, Eastern Region/East Zone, Western Region/West Zone) plus one unmatched value ('Central') to exercise the OTHERWISE branch, all unmodified from upstream logic. Added a small translate() step only to turn my underscore-safe DATALINES tokens back into space-separated region names, plus a PROC PRINT."
+}

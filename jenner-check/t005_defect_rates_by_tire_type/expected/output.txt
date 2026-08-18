@@ -1,0 +1,6 @@
+
+  tire_type  total_produced  total_defects  defect_rate
+-----------  --------------  -------------  -----------
+Winter                    4              2        50.00
+AllSeason                 4              1        25.00
+Performance               4              1        25.00
