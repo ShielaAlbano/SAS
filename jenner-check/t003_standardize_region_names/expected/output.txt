@@ -1,0 +1,12 @@
+
+tire_id   region
+-------  -------
+T001     North
+T002     North
+T003     South
+T004     South
+T005     East
+T006     East
+T007     West
+T008     West
+T009     Unknown

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_bar_chart_defect_rates",
+  "source_file": "Bar_Chart_of_Defect_Rates_by_Tire_Type.sas",
+  "source_blob_sha": "6dff795da561db8e910422732f80226f59d8f22d",
+  "source_commit": "32861fad25101123b081ae761a99a40b85324d16",
+  "notes": "Original reads an undefined tire_data table; substituted inline DATALINES with 12 units of defect_flag 0/1 across 3 tire types (same shape as t006 but a distinct source file/technique: PROC SGPLOT rather than PROC SQL alone) to exercise the aggregation + vbar chart logic unmodified."
+}

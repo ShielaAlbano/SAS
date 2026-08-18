@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_standardize_tire_sizes",
+  "source_file": "Standardize_Tire_Sizes.sas",
+  "source_blob_sha": "e6d15a8f30661aa31c460d4447b5a031577495fa",
+  "source_commit": "32861fad25101123b081ae761a99a40b85324d16",
+  "notes": "Step 1 of the repo's cleaning pipeline. Original reads an undefined tire_data table; substituted inline DATALINES with messy tire_size strings (mixed case, spaces, punctuation) to exercise the upcase/compress/strip logic unmodified. Added a PROC PRINT to surface the cleaned values."
+}

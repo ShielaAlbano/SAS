@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_remove_duplicate_records",
+  "source_file": "Remove_Duplicate_Records.sas",
+  "source_blob_sha": "d6358a049a9f4819ebf0f634100078bc3e2a2a67",
+  "source_commit": "32861fad25101123b081ae761a99a40b85324d16",
+  "notes": "Step 2 of the repo's cleaning pipeline. Original reads an undefined tire_data_cleaned table; substituted inline DATALINES with 3 tire_id values at different last_updated dates plus one exact duplicate row (same tire_id AND last_updated, since 'by tire_id descending last_updated' makes both variables part of the NODUPKEY comparison key) to exercise the nodupkey + descending sort logic unmodified. Added a PROC PRINT to surface the surviving rows."
+}

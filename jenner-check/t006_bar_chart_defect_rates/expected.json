@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-18T15:16:00Z",
+  "_captured_run_id": "r_26a450b6146d4fb2a81232fde3070a62",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table defect_rates created.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_monthly_sales_trends",
+  "source_file": "Calculate_Monthly_Sales_Trends.sas",
+  "source_blob_sha": "3da5a6807a5ee4e8cd58abab9dd805cf9861bc80",
+  "source_commit": "32861fad25101123b081ae761a99a40b85324d16",
+  "notes": "Original reads an undefined sales_data table; substituted inline DATALINES with 7 sales rows spread across Jan/Feb/Mar 2024 to exercise the PROC SQL month() grouping + aggregation logic unmodified. Added a PROC PRINT to surface the monthly rollup."
+}

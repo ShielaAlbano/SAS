@@ -1,0 +1,6 @@
+
+  tire_type  total_claims  total_claim_value  avg_claim_value
+-----------  ------------  -----------------  ---------------
+Winter                  3            $605.75          $201.92
+AllSeason               2            $205.50          $102.75
+Performance             1            $150.25          $150.25
